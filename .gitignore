@@ -1,3 +1,17 @@
+# Public リポジトリなので、決めた場所以外は Git に入れない（同期で別の内容が混ざっても公開しないため）。
+# 直下にフォルダやファイルを増やすときは、ここに足す
+/*
+!/.gitignore
+!/CLAUDE.md
+!/README.md
+!/home.md
+!/notes.base
+!/contests/
+!/templates/
+!/topics/
+!/.obsidian/
+[Pp][Rr][Ii][Vv][Aa][Tt][Ee]*
+
 # Obsidian の設定は、必要なものだけを管理する（同期プラグインの接続先や認証情報を入れないため）
 /.obsidian/*
 !/.obsidian/app.json
@@ -8,5 +22,4 @@
 !/.obsidian/plugins/quickadd/
 /.obsidian/plugins/quickadd/*
 !/.obsidian/plugins/quickadd/data.json
-/.trash/
 .DS_Store

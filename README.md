@@ -23,3 +23,7 @@ AtCoder の振り返り・手書きメモ・勉強ノートです。このフォ
 
 1. コマンドパレットで「QuickAdd: ノート作成：ABC」（復習なら「Upsolve」）を選び、`abc449` のようにコンテスト名を入れる
 2. 手書きをするときは、できたフォルダに Excalidraw の図を作る
+
+## 端末との同期
+
+Self-hosted LiveSync で、ほかの端末と同期しています。同期用の端末では、このリポジトリを clone せず、同期で取り込みます。QuickAdd の設定（`.obsidian/plugins/quickadd/data.json`）は同期されないので、端末ごとに入れます。
