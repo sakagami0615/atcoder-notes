@@ -1,0 +1,29 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+    - '!file.name.contains("excalidraw")'
+views:
+  - type: table
+    name: コンテスト
+    filters:
+      and:
+        - file.inFolder("contests")
+    order:
+      - file.name
+      - keywords
+      - created
+    sort:
+      - property: file.name
+        direction: DESC
+  - type: table
+    name: 勉強メモ
+    filters:
+      and:
+        - file.inFolder("topics")
+    order:
+      - file.name
+      - keywords
+      - created
+    sort:
+      - property: created
+        direction: DESC
