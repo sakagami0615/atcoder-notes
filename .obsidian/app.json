@@ -1,0 +1,14 @@
+{
+  "readableLineLength": false,
+  "alwaysUpdateLinks": true,
+  "showInlineTitle": false,
+  "foldHeading": true,
+  "foldIndent": true,
+  "vimMode": false,
+  "newFileLocation": "current",
+  "userIgnoreFilters": [
+    "templates/"
+  ],
+  "showLineNumber": true,
+  "attachmentFolderPath": "./"
+}
