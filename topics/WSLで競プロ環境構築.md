@@ -102,7 +102,7 @@ atcoder-libraryをダウンロード
 
 .vscode/c_cpp_properties.jsonのIncludePathに先ほどダウンロードしたLibraryパスを追加
 
-以下の2つの JSON 例では `★` が追加箇所の目印です。コピーする際は `★` を取り除き、パスを実際の環境に合わせて変更してください。
+以下の JSON 例をコピーする際は、パスを実際の環境に合わせて変更してください。
 
 ```json
 {
@@ -111,7 +111,7 @@ atcoder-libraryをダウンロード
             "name": "WSL",
             "includePath": [
                 "${workspaceFolder}/**",
-                "/path/to/ac-library/**" ★
+                "/path/to/ac-library/**"
             ],
             "defines": [],
             "compilerPath": "/usr/bin/g++",
@@ -139,8 +139,8 @@ atcoder-libraryをダウンロード
                 "${file}",
                 "-o",
                 "${fileDirname}/${fileBasenameNoExtension}",
-                "-I", ★
-                "/path/to/ac-library" ★
+                "-I",
+                "/path/to/ac-library"
             ],
             "options": {
                 "cwd": "${fileDirname}"
