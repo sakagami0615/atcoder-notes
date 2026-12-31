@@ -111,7 +111,7 @@ atcoder-libraryをダウンロード
             "name": "WSL",
             "includePath": [
                 "${workspaceFolder}/**",
-                "/path/to/ac-library/**"    ★
+                "/path/to/ac-library/**" ★
             ],
             "defines": [],
             "compilerPath": "/usr/bin/g++",
@@ -139,8 +139,8 @@ atcoder-libraryをダウンロード
                 "${file}",
                 "-o",
                 "${fileDirname}/${fileBasenameNoExtension}",
-                "-I",                                           ★
-                "/path/to/ac-library"     ★
+                "-I", ★
+                "/path/to/ac-library" ★
             ],
             "options": {
                 "cwd": "${fileDirname}"
